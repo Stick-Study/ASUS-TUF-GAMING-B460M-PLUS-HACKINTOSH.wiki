@@ -15,7 +15,7 @@ SSDT-PLUG的目的是让内核的XCPM(XNU's CPU Power Management)来管理我们
 * [SSDT-RHUB.aml](https://dortania.github.io/Getting-Started-With-ACPI/Universal/rhub.html)(must)
   * So on 400 series motherboards, certain OEMs have broken the ACPI spec and this results in issues when booting into macOS. To fix this, we'll want to turn off the RHUB device and force macOS to manually rebuild the ports.(fix Root-device errors **on Asus and potentially MSI boards**.)<br>
 因为在 400 系列主板上，某些 OEM 破坏了 ACPI 规范，这导致在启动到 macOS 时出现问题。要解决此问题，我们需要关闭 RHUB 设备并强制 macOS 手动重建端口。（在**华硕和部分的微星主板**上使用以修复Root-device错误）
-* [SSDT-PMCR.aml](https://github.com/daliansky/OC-little/blob/master/06-%E6%B7%BB%E5%8A%A0%E7%BC%BA%E5%A4%B1%E7%9A%84%E9%83%A8%E4%BB%B6/SSDT-PMCR.md)(optional)
+* [SSDT-PMCR.aml](https://github.com/daliansky/OC-little/blob/master/06-%E6%B7%BB%E5%8A%A0%E7%BC%BA%E5%A4%B1%E7%9A%84%E9%83%A8%E4%BB%B6/SSDT-PMCR.md)(maybe must)
   * Adding APP9876.<br>
 添加缺失的APP9876。
 * [SSDT-SBUS-MCHC.aml](https://dortania.github.io/Getting-Started-With-ACPI/Universal/smbus.html)(optional)
